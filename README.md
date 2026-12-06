@@ -3,8 +3,8 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=24292F&height=160&text=Harsh%20Katole&fontSize=44&fontColor=FFFFFF&fontAlignY=40&desc=Full-Stack%20Developer&descSize=18&descAlignY=72" width="100%" alt="Harsh Katole, Full-Stack Developer" />
 
 <p>
-<a href="[LINKEDIN_URL]"><img src="https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:[GMAIL_ADDRESS]"><img src="https://img.shields.io/badge/Gmail-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/harsh-katole-032961329/"><img src="https://img.shields.io/badge/LinkedIn-24292F?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=harshkatole31@gmail.com"><img src="https://img.shields.io/badge/Gmail-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://github.com/harshkatole31-collab?tab=repositories"><img src="https://img.shields.io/badge/GitHub_Repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
 </p>
 
