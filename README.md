@@ -1,20 +1,16 @@
 <div align="center">
 
-<!-- Animated Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:2563EB&height=200§ion=header&text=Harsh%20Katole&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer&descSize=20&descAlignY=60" width="100%" alt="Harsh Katole - Full-Stack Developer" />
+<!-- Crisp, Fast-Loading Header -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1E3A8A,100:2563EB&height=180§ion=header&text=Harsh%20Katole&fontSize=46&fontColor=FFFFFF&animation=scaleIn&fontAlignY=40&desc=Full-Stack%20Developer&descSize=20&descAlignY=66" width="100%" alt="Harsh Katole - Full-Stack Developer" />
 
-<!-- Clickable Action Buttons -->
-<p>
-  <a href="YOUR_LINKEDIN_PROFILE_URL" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_GMAIL_ADDRESS@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/harshkatole31-collab?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
-  </a>
-</p>
+<br />
+
+<!-- Clickable Action Buttons (No stray underlines) -->
+<a href="YOUR_LINKEDIN_PROFILE_URL" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+ 
+<a href="mailto:YOUR_GMAIL_ADDRESS@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+ 
+<a href="https://github.com/harshkatole31-collab?tab=repositories" target="_blank"><img src="https://img.shields.io/badge/GitHub_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" /></a>
 
 </div>
 
@@ -44,9 +40,8 @@ Full-Stack Developer focused on building scalable, end-to-end web applications w
 
 ---
 
-### GitHub Overview
+### GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=harshkatole31-collab&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=60A5FA&icon_color=3B82F6&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshkatole31-collab&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=60A5FA&text_color=E2E8F0" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=harshkatole31-collab&theme=tokyonight&hide_border=true&background=0F172A&ring=3B82F6&fire=60A5FA&currStreakLabel=60A5FA" alt="GitHub Streak" />
 </div>
